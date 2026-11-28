@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LithiumNasko Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="terminal">
+        <header>
+            <span>LITHIUMNASKO TERMINAL</span>
+            <span class="online">● ONLINE</span>
+        </header>
+
+        <section id="output">
+            <pre>
+LithiumNasko BIOS v1.0
+
+Initializing system...
+Loading projects...
+Connection established.
+
+Type "help" to see commands.
+            </pre>
+        </section>
+
+        <form id="command-form">
+            <label for="command">root@lithium:~$</label>
+            <input id="command" autocomplete="off" autofocus>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
